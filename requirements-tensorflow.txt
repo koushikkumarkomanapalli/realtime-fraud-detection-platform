@@ -1,0 +1,5 @@
+# Optional, for CPU/GPU/TPU training script (scripts/train_tensorflow.py)
+tensorflow>=2.16
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4

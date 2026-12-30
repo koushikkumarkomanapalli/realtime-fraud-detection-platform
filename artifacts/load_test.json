@@ -1,0 +1,9 @@
+{
+  "requests": 600,
+  "concurrency": 20,
+  "seconds": 6.726,
+  "requests_per_second": 89.2,
+  "p95_ms": 291.09,
+  "median_ms": 208.08,
+  "setup": "in-process ASGI, local CPU, in-memory online store, no network"
+}

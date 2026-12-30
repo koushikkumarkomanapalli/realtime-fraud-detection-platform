@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+duckdb
+fastapi
+uvicorn
+httpx
+pytest
+# Optional: redis, kafka-python, pyspark, tensorflow (see docs/design.md)

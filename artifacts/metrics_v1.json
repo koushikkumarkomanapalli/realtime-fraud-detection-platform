@@ -1,0 +1,62 @@
+{
+  "rows": 60000,
+  "train_rows": 48000,
+  "test_rows": 12000,
+  "fraud_rate": 0.01695,
+  "test_fraud_rate": 0.01775,
+  "baseline": {
+    "model": "logistic_regression",
+    "pr_auc": 0.44488589909027965,
+    "train_seconds_cpu": 0.78531304299986
+  },
+  "model": {
+    "model": "hist_gradient_boosting (scikit-learn fallback)",
+    "pr_auc": 0.4463042987529998,
+    "roc_auc": 0.9052313940200689,
+    "train_seconds_cpu": 3.2865948479998224
+  },
+  "features": [
+    "amount",
+    "log_amount",
+    "hour",
+    "is_night",
+    "user_prior_count",
+    "user_prior_amount_mean",
+    "amount_ratio_to_user_mean",
+    "seconds_since_last_txn",
+    "merchant_prior_count",
+    "user_merchant_prior_count",
+    "txn_count_1h",
+    "amount_sum_1h"
+  ],
+  "version": 1,
+  "model_path": "artifacts/model_v1.pkl",
+  "reference": {
+    "score_deciles": [
+      0.012919391568114209,
+      0.019667283597545125,
+      0.03425122188467394,
+      0.06133627045172663,
+      0.08235185452520104,
+      0.11670608632642644,
+      0.15267416626964161,
+      0.19357049809739713,
+      0.2749084999390027,
+      0.42705999294241753,
+      0.9893304408329939
+    ],
+    "amount_deciles": [
+      1.52,
+      11.159,
+      15.85,
+      20.37,
+      25.346000000000004,
+      30.9,
+      37.75,
+      46.99,
+      60.30600000000002,
+      85.33,
+      753.2
+    ]
+  }
+}
